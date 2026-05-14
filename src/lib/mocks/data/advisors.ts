@@ -1,0 +1,61 @@
+import type { Advisor } from '@/lib/types';
+
+export const ADVISORS: Advisor[] = [
+  {
+    id: 'adv-1',
+    name: 'María Camila Restrepo',
+    email: 'maria.restrepo@360viajes.co',
+    avatarUrl: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Maria',
+    whatsappNumber: '+573001112233',
+    status: 'online',
+    activeChatsCount: 2,
+    maxConcurrentChats: 5,
+    stats: { salesThisMonth: 18500000, conversionRate: 0.42, avgResponseTimeSec: 45 },
+  },
+  {
+    id: 'adv-2',
+    name: 'Juan David Ramírez',
+    email: 'juan.ramirez@360viajes.co',
+    avatarUrl: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Juan',
+    whatsappNumber: '+573002223344',
+    status: 'online',
+    activeChatsCount: 3,
+    maxConcurrentChats: 5,
+    stats: { salesThisMonth: 22300000, conversionRate: 0.51, avgResponseTimeSec: 30 },
+  },
+  {
+    id: 'adv-3',
+    name: 'Laura Sofía Mejía',
+    email: 'laura.mejia@360viajes.co',
+    avatarUrl: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Laura',
+    whatsappNumber: '+573003334455',
+    status: 'busy',
+    activeChatsCount: 5,
+    maxConcurrentChats: 5,
+    stats: { salesThisMonth: 16700000, conversionRate: 0.38, avgResponseTimeSec: 60 },
+  },
+  {
+    id: 'adv-4',
+    name: 'Carlos Alberto Torres',
+    email: 'carlos.torres@360viajes.co',
+    avatarUrl: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Carlos',
+    whatsappNumber: '+573004445566',
+    status: 'online',
+    activeChatsCount: 1,
+    maxConcurrentChats: 6,
+    stats: { salesThisMonth: 25100000, conversionRate: 0.55, avgResponseTimeSec: 25 },
+  },
+  {
+    id: 'adv-5',
+    name: 'Andrea Patricia Gómez',
+    email: 'andrea.gomez@360viajes.co',
+    avatarUrl: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Andrea',
+    whatsappNumber: '+573005556677',
+    status: 'offline',
+    activeChatsCount: 0,
+    maxConcurrentChats: 5,
+    stats: { salesThisMonth: 14200000, conversionRate: 0.33, avgResponseTimeSec: 90 },
+  },
+];
+
+export const getAdvisorById = (id: string) => ADVISORS.find(a => a.id === id);

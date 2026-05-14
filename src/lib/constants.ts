@@ -1,0 +1,9 @@
+export const WHATSAPP_NUMBER = '+573001234567';
+export const MAX_CHATS_PER_ADVISOR = 5;
+export const COMPANY_NAME = '360° Viajes y Turismo';
+export const COMPANY_TAGLINE = 'Tu próximo viaje empieza aquí';
+export const SUPPORT_EMAIL = 'hola@360viajes.co';
+export const SUPPORT_PHONE = '+57 300 123 4567';
+export const COMPANY_ADDRESS = 'Calle 100 #15-20, Bogotá, Colombia';
+export const CHAT_BOT_NAME = 'Aura';
+export const ADVISOR_RESPONSE_REFETCH_MS = 3000;
